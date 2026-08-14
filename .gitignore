@@ -1,0 +1,17 @@
+# Python environments and generated files
+ai-service/.venv/
+ai-service/venv/
+ai-service/env/
+ai-service/__pycache__/
+ai-service/**/*.py[cod]
+ai-service/.pytest_cache/
+ai-service/.mypy_cache/
+
+# Local secrets
+.env
+*.env
+!.env.example
+
+# Operating-system files
+.DS_Store
+Thumbs.db
